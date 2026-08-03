@@ -1,0 +1,69 @@
+C:\Users\HP\Downloads\ChatBot-Awwa\ChatBot-Awwa\backend\venv\Lib\site-packages\pypdf\_crypt_providers\_cryptography.py:32: CryptographyDeprecationWarning: ARC4 has been moved to cryptography.hazmat.decrepit.ciphers.algorithms.ARC4 and will be removed from cryptography.hazmat.primitives.ciphers.algorithms in 48.0.0.
+  from cryptography.hazmat.primitives.ciphers.algorithms import AES, ARC4
+INFO:     Started server process [28124]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://0.0.0.0:8000 (Press CTRL+C to quit)
+INFO:     ('127.0.0.1', 56201) - "WebSocket /chat/ws" [accepted]
+INFO:     connection open
+INFO:     ('127.0.0.1', 50626) - "WebSocket /chat/ws" [accepted]
+INFO:     connection open
+INFO:     ('127.0.0.1', 54304) - "WebSocket /chat/ws" [accepted]
+INFO:     connection open
+INFO:     ('127.0.0.1', 49694) - "WebSocket /chat/ws" [accepted]
+INFO:     connection open
+INFO:     ('127.0.0.1', 59317) - "WebSocket /chat/ws" [accepted]
+INFO:     connection open
+INFO:     ('127.0.0.1', 62219) - "WebSocket /chat/ws" [accepted]
+INFO:     connection open
+INFO:     ('127.0.0.1', 59345) - "WebSocket /chat/ws" [accepted]
+INFO:     connection open
+INFO:     ('127.0.0.1', 50926) - "WebSocket /chat/ws" [accepted]
+INFO:     connection open
+INFO:     ('127.0.0.1', 56413) - "WebSocket /chat/ws" [accepted]
+INFO:     connection open
+INFO:     ('127.0.0.1', 49670) - "WebSocket /chat/ws" [accepted]
+INFO:     connection open
+INFO:     ('127.0.0.1', 58719) - "WebSocket /chat/ws" [accepted]
+INFO:     connection open
+INFO:     ('127.0.0.1', 62970) - "WebSocket /chat/ws" [accepted]
+INFO:     connection open
+INFO:     ('127.0.0.1', 54257) - "WebSocket /chat/ws" [accepted]
+INFO:     connection open
+INFO:     ('127.0.0.1', 62143) - "WebSocket /chat/ws" [accepted]
+INFO:     connection open
+INFO:     ('127.0.0.1', 52051) - "WebSocket /chat/ws" [accepted]
+INFO:     connection open
+INFO:     ('127.0.0.1', 62804) - "WebSocket /chat/ws" [accepted]
+INFO:     connection open
+INFO:     ('127.0.0.1', 50545) - "WebSocket /chat/ws" [accepted]
+INFO:     connection open
+INFO:     ('127.0.0.1', 60630) - "WebSocket /chat/ws" [accepted]
+INFO:     connection open
+INFO:     ('127.0.0.1', 62579) - "WebSocket /chat/ws" [accepted]
+INFO:     connection open
+INFO:     ('127.0.0.1', 50969) - "WebSocket /chat/ws" [accepted]
+INFO:     connection open
+INFO:     connection closed
+INFO:     connection closed
+INFO:     connection closed
+INFO:     connection closed
+INFO:     connection closed
+INFO:     connection closed
+INFO:     connection closed
+INFO:     connection closed
+INFO:     connection closed
+INFO:     connection closed
+INFO:     connection closed
+INFO:     connection closed
+INFO:     connection closed
+INFO:     connection closed
+INFO:     connection closed
+INFO:     connection closed
+INFO:     connection closed
+INFO:     connection closed
+INFO:     connection closed
+INFO:     connection closed
+INFO:     ('127.0.0.1', 62244) - "WebSocket /chat/ws" [accepted]
+INFO:     connection open
+INFO:     connection closed
